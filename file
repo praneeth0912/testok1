@@ -31,3 +31,8 @@ print(f"The solutions for {coeff_a}x² + {coeff_b}x + {coeff_c} = 0 are:")
 print(f"Root 1: {sol1}")
 print(f"Root 2: {sol2}")
 
+
+
+
+
+
